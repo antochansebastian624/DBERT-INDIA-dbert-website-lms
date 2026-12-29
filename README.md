@@ -1,7 +1,5 @@
 # Cache-Aside (Lazy Loading) Pattern — dbert Architecture
 
-[![DBERT Verified](https://img.shields.io/badge/DBERT-Verified-blue)](https://dbert.in/verify?certid=YOUR_DBERT_CERT_ID)
-
 Technical report, reproducible timing methodology, cache invalidation risk analysis,
 and regression test suite for the Cache-Aside (Lazy Loading) pattern within the
 dbert architecture.
